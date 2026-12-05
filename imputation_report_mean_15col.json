@@ -1,0 +1,35 @@
+{
+  "cells_by_column": {
+    "phosphorus_kg_ha": 29697,
+    "potassium_kg_ha": 24888,
+    "soil_ph": 19920
+  },
+  "cells_filled": 74505,
+  "cols": 15,
+  "dataset": "crop_yield_data_mean_15col.csv",
+  "exactly_two_columns_removed": [
+    "irrigation_mm",
+    "days_from_last_harvest",
+    "nitrogen_kg_ha",
+    "rainfall_mm",
+    "avg_temp_c",
+    "humidity_pct",
+    "pest_index",
+    "crop_yield_tons"
+  ],
+  "mean_decimals": 2,
+  "means": {
+    "phosphorus_kg_ha": 60.5,
+    "potassium_kg_ha": 71.74,
+    "soil_ph": 6.51
+  },
+  "negative_rows_removed": 7,
+  "pipeline_order": [
+    "impute huge chunk first (soil_ph, phosphorus_kg_ha, potassium_kg_ha)",
+    "remove the rows of the exactly-2-missing columns (16)",
+    "remove negative rows (7)",
+    "drop redundant columns last (weather_zone, season, days_from_last_harvest)"
+  ],
+  "rows": 247298,
+  "two_rows_removed": 16
+}

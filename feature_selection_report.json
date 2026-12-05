@@ -1,0 +1,172 @@
+{
+  "dataset": "C:\\Users\\Sanele Rondo\\OneDrive\\Desktop\\sanele.csv",
+  "rows": 247319,
+  "target": "crop_yield_tons",
+  "columns": 35,
+  "method_scores": {
+    "f_regression": {
+      "soil_ph": 0.1293585898673071,
+      "irrigation_mm": 2467.4227876067093,
+      "days_from_last_harvest": 0.04669755604099651,
+      "nitrogen_kg_ha": 5695.455585656364,
+      "rainfall_mm": 652.6326870971277,
+      "avg_temp_c": 1628.7978215193273,
+      "phosphorus_kg_ha": 2213.9383488934054,
+      "humidity_pct": 0.8365698010842262,
+      "pest_index": 5336.689219596467,
+      "potassium_kg_ha": 2372.494396573664
+    },
+    "mutual_info": {
+      "soil_ph": 0.0056078803190962034,
+      "irrigation_mm": 0.0029024063127174315,
+      "days_from_last_harvest": 0.0,
+      "nitrogen_kg_ha": 0.0140253865338833,
+      "rainfall_mm": 0.03327325769255385,
+      "avg_temp_c": 0.05667166942792079,
+      "phosphorus_kg_ha": 0.004524717738933148,
+      "humidity_pct": 0.001350206346463878,
+      "pest_index": 0.011180257265215765,
+      "potassium_kg_ha": 0.00474203398239581
+    },
+    "lasso": {
+      "soil_ph": 0.00017190537660677992,
+      "irrigation_mm": 0.43040685916435045,
+      "days_from_last_harvest": 0.0020897197918680827,
+      "nitrogen_kg_ha": 0.6588460074423692,
+      "rainfall_mm": 0.2230243642869927,
+      "avg_temp_c": 0.3585387439540396,
+      "phosphorus_kg_ha": 0.41539728947421756,
+      "humidity_pct": 0.00740254569247706,
+      "pest_index": 0.637979214330739,
+      "potassium_kg_ha": 0.4327908046166615
+    },
+    "rf": {
+      "soil_ph": 0.0228614216998499,
+      "irrigation_mm": 0.028268429765451252,
+      "days_from_last_harvest": 0.01605376982058647,
+      "nitrogen_kg_ha": 0.042818115009981665,
+      "rainfall_mm": 0.19713634362360286,
+      "avg_temp_c": 0.18735302675386076,
+      "phosphorus_kg_ha": 0.0255376127027696,
+      "humidity_pct": 0.01672455173524653,
+      "pest_index": 0.03608460608898442,
+      "potassium_kg_ha": 0.026968455465050983
+    },
+    "rfe": {
+      "soil_ph": 1.0,
+      "irrigation_mm": 10.0,
+      "days_from_last_harvest": 10.0,
+      "nitrogen_kg_ha": 10.0,
+      "rainfall_mm": 10.0,
+      "avg_temp_c": 10.0,
+      "phosphorus_kg_ha": 10.0,
+      "humidity_pct": 10.0,
+      "pest_index": 10.0,
+      "potassium_kg_ha": 10.0
+    }
+  },
+  "summary": {
+    "soil_ph": {
+      "f_regression": 0.1293585898673071,
+      "mutual_info": 0.0056078803190962034,
+      "lasso": 0.00017190537660677992,
+      "rf": 0.0228614216998499,
+      "rfe": 1.0,
+      "mean_rank": 3.0,
+      "rank": 1.0
+    },
+    "irrigation_mm": {
+      "f_regression": 2467.4227876067093,
+      "mutual_info": 0.0029024063127174315,
+      "lasso": 0.43040685916435045,
+      "rf": 0.028268429765451252,
+      "rfe": 10.0,
+      "mean_rank": 3.0,
+      "rank": 1.0
+    },
+    "days_from_last_harvest": {
+      "f_regression": 0.04669755604099651,
+      "mutual_info": 0.0,
+      "lasso": 0.0020897197918680827,
+      "rf": 0.01605376982058647,
+      "rfe": 10.0,
+      "mean_rank": 3.0,
+      "rank": 1.0
+    },
+    "nitrogen_kg_ha": {
+      "f_regression": 5695.455585656364,
+      "mutual_info": 0.0140253865338833,
+      "lasso": 0.6588460074423692,
+      "rf": 0.042818115009981665,
+      "rfe": 10.0,
+      "mean_rank": 3.0,
+      "rank": 1.0
+    },
+    "rainfall_mm": {
+      "f_regression": 652.6326870971277,
+      "mutual_info": 0.03327325769255385,
+      "lasso": 0.2230243642869927,
+      "rf": 0.19713634362360286,
+      "rfe": 10.0,
+      "mean_rank": 3.0,
+      "rank": 1.0
+    },
+    "avg_temp_c": {
+      "f_regression": 1628.7978215193273,
+      "mutual_info": 0.05667166942792079,
+      "lasso": 0.3585387439540396,
+      "rf": 0.18735302675386076,
+      "rfe": 10.0,
+      "mean_rank": 3.0,
+      "rank": 1.0
+    },
+    "phosphorus_kg_ha": {
+      "f_regression": 2213.9383488934054,
+      "mutual_info": 0.004524717738933148,
+      "lasso": 0.41539728947421756,
+      "rf": 0.0255376127027696,
+      "rfe": 10.0,
+      "mean_rank": 3.0,
+      "rank": 1.0
+    },
+    "humidity_pct": {
+      "f_regression": 0.8365698010842262,
+      "mutual_info": 0.001350206346463878,
+      "lasso": 0.00740254569247706,
+      "rf": 0.01672455173524653,
+      "rfe": 10.0,
+      "mean_rank": 3.0,
+      "rank": 1.0
+    },
+    "pest_index": {
+      "f_regression": 5336.689219596467,
+      "mutual_info": 0.011180257265215765,
+      "lasso": 0.637979214330739,
+      "rf": 0.03608460608898442,
+      "rfe": 10.0,
+      "mean_rank": 3.0,
+      "rank": 1.0
+    },
+    "potassium_kg_ha": {
+      "f_regression": 2372.494396573664,
+      "mutual_info": 0.00474203398239581,
+      "lasso": 0.4327908046166615,
+      "rf": 0.026968455465050983,
+      "rfe": 10.0,
+      "mean_rank": 3.0,
+      "rank": 1.0
+    }
+  },
+  "top_consensus": [
+    "soil_ph",
+    "irrigation_mm",
+    "days_from_last_harvest",
+    "nitrogen_kg_ha",
+    "rainfall_mm",
+    "avg_temp_c",
+    "phosphorus_kg_ha",
+    "humidity_pct",
+    "pest_index",
+    "potassium_kg_ha"
+  ]
+}
